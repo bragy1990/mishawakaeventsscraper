@@ -1,85 +1,5 @@
 [
   {
-    "title": "Holiday Craft Fair",
-    "url": "https://mishawaka.in.gov/event/16140/",
-    "location": "Battell Community Center | 904 N Main St | Mishawaka, IN 46545",
-    "description": "Get into the festive spirit at our curated Holiday Craft Fair on Saturday, November 14th from 9:00 am - 1:00 pm located in the Battell Community Center. This delightful event […]",
-    "iso_start": "2026-11-14T09:00:00-05:00",
-    "iso_end": "2026-11-14T13:00:00-05:00",
-    "schedule_instances": [
-      {
-        "date": "2026-11-14",
-        "start_time": "09:00:00",
-        "end_time": "13:00:00",
-        "all_day": false
-      }
-    ]
-  },
-  {
-    "title": "Board of Public Works Meeting.",
-    "url": "https://mishawaka.in.gov/event/board-of-public-works-meeting-2/2026-11-03/",
-    "location": "City of Mishawaka, Board of Works and Safety Room | 100 Lincolnway West | Mishawaka, IN 46544",
-    "description": "",
-    "iso_start": "2026-11-03T10:00:00-05:00",
-    "iso_end": "2026-11-03T11:00:00-05:00",
-    "schedule_instances": [
-      {
-        "date": "2026-11-03",
-        "start_time": "10:00:00",
-        "end_time": "11:00:00",
-        "all_day": false
-      }
-    ]
-  },
-  {
-    "title": "Board of Public Works Meeting.",
-    "url": "https://mishawaka.in.gov/event/board-of-public-works-meeting-2/2026-11-10/",
-    "location": "City of Mishawaka, Board of Works and Safety Room | 100 Lincolnway West | Mishawaka, IN 46544",
-    "description": "",
-    "iso_start": "2026-11-10T10:00:00-05:00",
-    "iso_end": "2026-11-10T11:00:00-05:00",
-    "schedule_instances": [
-      {
-        "date": "2026-11-10",
-        "start_time": "10:00:00",
-        "end_time": "11:00:00",
-        "all_day": false
-      }
-    ]
-  },
-  {
-    "title": "Board of Public Works Meeting.",
-    "url": "https://mishawaka.in.gov/event/board-of-public-works-meeting-2/2026-11-17/",
-    "location": "City of Mishawaka, Board of Works and Safety Room | 100 Lincolnway West | Mishawaka, IN 46544",
-    "description": "",
-    "iso_start": "2026-11-17T10:00:00-05:00",
-    "iso_end": "2026-11-17T11:00:00-05:00",
-    "schedule_instances": [
-      {
-        "date": "2026-11-17",
-        "start_time": "10:00:00",
-        "end_time": "11:00:00",
-        "all_day": false
-      }
-    ]
-  },
-  {
-    "title": "Board of Public Works Meeting.",
-    "url": "https://mishawaka.in.gov/event/board-of-public-works-meeting-2/2026-11-24/",
-    "location": "City of Mishawaka, Board of Works and Safety Room | 100 Lincolnway West | Mishawaka, IN 46544",
-    "description": "",
-    "iso_start": "2026-11-24T10:00:00-05:00",
-    "iso_end": "2026-11-24T11:00:00-05:00",
-    "schedule_instances": [
-      {
-        "date": "2026-11-24",
-        "start_time": "10:00:00",
-        "end_time": "11:00:00",
-        "all_day": false
-      }
-    ]
-  },
-  {
     "title": "Board of Public Works Meeting.",
     "url": "https://mishawaka.in.gov/event/board-of-public-works-meeting-2/2026-12-01/",
     "location": "City of Mishawaka, Board of Works and Safety Room | 100 Lincolnway West | Mishawaka, IN 46544",
@@ -432,17 +352,81 @@
     ]
   },
   {
-    "title": "Board of Zoning Appeals",
-    "url": "https://mishawaka.in.gov/event/board-of-zoning-appeals/2026-11-10/",
-    "location": "City Hall, Council Chambers | 100 Lincolnway West | Mishawaka, IN 46544",
+    "title": "Board of Public Works Meeting.",
+    "url": "https://mishawaka.in.gov/event/board-of-public-works-meeting-2/2027-05-04/",
+    "location": "City of Mishawaka, Board of Works and Safety Room | 100 Lincolnway West | Mishawaka, IN 46544",
     "description": "",
-    "iso_start": "2026-11-10T18:00:00-05:00",
-    "iso_end": "2026-11-10T19:00:00-05:00",
+    "iso_start": "2027-05-04T10:00:00-04:00",
+    "iso_end": "2027-05-04T11:00:00-04:00",
     "schedule_instances": [
       {
-        "date": "2026-11-10",
-        "start_time": "18:00:00",
-        "end_time": "19:00:00",
+        "date": "2027-05-04",
+        "start_time": "10:00:00",
+        "end_time": "11:00:00",
+        "all_day": false
+      }
+    ]
+  },
+  {
+    "title": "Board of Public Works Meeting.",
+    "url": "https://mishawaka.in.gov/event/board-of-public-works-meeting-2/2027-05-11/",
+    "location": "City of Mishawaka, Board of Works and Safety Room | 100 Lincolnway West | Mishawaka, IN 46544",
+    "description": "",
+    "iso_start": "2027-05-11T10:00:00-04:00",
+    "iso_end": "2027-05-11T11:00:00-04:00",
+    "schedule_instances": [
+      {
+        "date": "2027-05-11",
+        "start_time": "10:00:00",
+        "end_time": "11:00:00",
+        "all_day": false
+      }
+    ]
+  },
+  {
+    "title": "Board of Public Works Meeting.",
+    "url": "https://mishawaka.in.gov/event/board-of-public-works-meeting-2/2027-05-18/",
+    "location": "City of Mishawaka, Board of Works and Safety Room | 100 Lincolnway West | Mishawaka, IN 46544",
+    "description": "",
+    "iso_start": "2027-05-18T10:00:00-04:00",
+    "iso_end": "2027-05-18T11:00:00-04:00",
+    "schedule_instances": [
+      {
+        "date": "2027-05-18",
+        "start_time": "10:00:00",
+        "end_time": "11:00:00",
+        "all_day": false
+      }
+    ]
+  },
+  {
+    "title": "Board of Public Works Meeting.",
+    "url": "https://mishawaka.in.gov/event/board-of-public-works-meeting-2/2027-05-25/",
+    "location": "City of Mishawaka, Board of Works and Safety Room | 100 Lincolnway West | Mishawaka, IN 46544",
+    "description": "",
+    "iso_start": "2027-05-25T10:00:00-04:00",
+    "iso_end": "2027-05-25T11:00:00-04:00",
+    "schedule_instances": [
+      {
+        "date": "2027-05-25",
+        "start_time": "10:00:00",
+        "end_time": "11:00:00",
+        "all_day": false
+      }
+    ]
+  },
+  {
+    "title": "Board of Public Works Meeting.",
+    "url": "https://mishawaka.in.gov/event/board-of-public-works-meeting-2/2027-06-01/",
+    "location": "City of Mishawaka, Board of Works and Safety Room | 100 Lincolnway West | Mishawaka, IN 46544",
+    "description": "",
+    "iso_start": "2027-06-01T10:00:00-04:00",
+    "iso_end": "2027-06-01T11:00:00-04:00",
+    "schedule_instances": [
+      {
+        "date": "2027-06-01",
+        "start_time": "10:00:00",
+        "end_time": "11:00:00",
         "all_day": false
       }
     ]
@@ -528,16 +512,16 @@
     ]
   },
   {
-    "title": "Common Council Meeting",
-    "url": "https://mishawaka.in.gov/event/common-council-meeting-2-2-2/2026-11-16/",
+    "title": "Board of Zoning Appeals",
+    "url": "https://mishawaka.in.gov/event/board-of-zoning-appeals/2027-05-11/",
     "location": "City Hall, Council Chambers | 100 Lincolnway West | Mishawaka, IN 46544",
-    "description": "In accordance with Indiana law, please consider this our annual notice of the Mishawaka Common Council Meetings: The regular meetings of the Common Council of the City of Mishawaka, Indiana, […]",
-    "iso_start": "2026-11-16T17:45:00-05:00",
-    "iso_end": "2026-11-16T19:00:00-05:00",
+    "description": "",
+    "iso_start": "2027-05-11T18:00:00-04:00",
+    "iso_end": "2027-05-11T19:00:00-04:00",
     "schedule_instances": [
       {
-        "date": "2026-11-16",
-        "start_time": "17:45:00",
+        "date": "2027-05-11",
+        "start_time": "18:00:00",
         "end_time": "19:00:00",
         "all_day": false
       }
@@ -561,22 +545,6 @@
   },
   {
     "title": "Common Council Meeting",
-    "url": "https://mishawaka.in.gov/event/common-council-meeting/2026-11-09/",
-    "location": "City Hall, Council Chambers | 100 Lincolnway West | Mishawaka, IN 46544",
-    "description": "In accordance with Indiana law, please consider this our annual notice of the Mishawaka Common Council Meetings: The regular meetings of the Common Council of the City of Mishawaka, Indiana, […]",
-    "iso_start": "2026-11-09T17:45:00-05:00",
-    "iso_end": "2026-11-09T19:00:00-05:00",
-    "schedule_instances": [
-      {
-        "date": "2026-11-09",
-        "start_time": "17:45:00",
-        "end_time": "19:00:00",
-        "all_day": false
-      }
-    ]
-  },
-  {
-    "title": "Common Council Meeting",
     "url": "https://mishawaka.in.gov/event/common-council-meeting/2026-12-07/",
     "location": "City Hall, Council Chambers | 100 Lincolnway West | Mishawaka, IN 46544",
     "description": "In accordance with Indiana law, please consider this our annual notice of the Mishawaka Common Council Meetings: The regular meetings of the Common Council of the City of Mishawaka, Indiana, […]",
@@ -587,22 +555,6 @@
         "date": "2026-12-07",
         "start_time": "17:45:00",
         "end_time": "19:00:00",
-        "all_day": false
-      }
-    ]
-  },
-  {
-    "title": "Historic Preservation Commission",
-    "url": "https://mishawaka.in.gov/event/historic-preservation-commission/2026-11-03/",
-    "location": "City of Mishawaka, Board of Works and Safety Room | 100 Lincolnway West | Mishawaka, IN 46544",
-    "description": "The Historic Preservation Commission meets in the Board of Public Works room on the first Tuesday of each month at 4 p.m. All meetings are open to the public. You […]",
-    "iso_start": "2026-11-03T16:00:00-05:00",
-    "iso_end": "2026-11-03T17:00:00-05:00",
-    "schedule_instances": [
-      {
-        "date": "2026-11-03",
-        "start_time": "16:00:00",
-        "end_time": "17:00:00",
         "all_day": false
       }
     ]
@@ -688,17 +640,33 @@
     ]
   },
   {
-    "title": "Parks and Recreation Board meeting",
-    "url": "https://mishawaka.in.gov/event/parks-and-recreation-board-meeting-2/2026-11-23/",
-    "location": "Ironworks Event Center | 414 N. Hill St. | Mishawaka, IN 46544",
-    "description": "Parks & Recreation Board The Parks & Recreation Board works in cooperation with the Parks and Recreation Department and meets on the second and fourth Mondays of each month at […]",
-    "iso_start": "2026-11-23T16:30:00-05:00",
-    "iso_end": "2026-11-23T17:30:00-05:00",
+    "title": "Historic Preservation Commission",
+    "url": "https://mishawaka.in.gov/event/historic-preservation-commission/2027-05-04/",
+    "location": "City of Mishawaka, Board of Works and Safety Room | 100 Lincolnway West | Mishawaka, IN 46544",
+    "description": "The Historic Preservation Commission meets in the Board of Public Works room on the first Tuesday of each month at 4 p.m. All meetings are open to the public. You […]",
+    "iso_start": "2027-05-04T16:00:00-04:00",
+    "iso_end": "2027-05-04T17:00:00-04:00",
     "schedule_instances": [
       {
-        "date": "2026-11-23",
-        "start_time": "16:30:00",
-        "end_time": "17:30:00",
+        "date": "2027-05-04",
+        "start_time": "16:00:00",
+        "end_time": "17:00:00",
+        "all_day": false
+      }
+    ]
+  },
+  {
+    "title": "Historic Preservation Commission",
+    "url": "https://mishawaka.in.gov/event/historic-preservation-commission/2027-06-01/",
+    "location": "City of Mishawaka, Board of Works and Safety Room | 100 Lincolnway West | Mishawaka, IN 46544",
+    "description": "The Historic Preservation Commission meets in the Board of Public Works room on the first Tuesday of each month at 4 p.m. All meetings are open to the public. You […]",
+    "iso_start": "2027-06-01T16:00:00-04:00",
+    "iso_end": "2027-06-01T17:00:00-04:00",
+    "schedule_instances": [
+      {
+        "date": "2027-06-01",
+        "start_time": "16:00:00",
+        "end_time": "17:00:00",
         "all_day": false
       }
     ]
@@ -785,14 +753,14 @@
   },
   {
     "title": "Parks and Recreation Board meeting",
-    "url": "https://mishawaka.in.gov/event/parks-and-recreation-board-meeting/2026-11-09/",
+    "url": "https://mishawaka.in.gov/event/parks-and-recreation-board-meeting-2/2027-05-24/",
     "location": "Ironworks Event Center | 414 N. Hill St. | Mishawaka, IN 46544",
     "description": "Parks & Recreation Board The Parks & Recreation Board works in cooperation with the Parks and Recreation Department and meets on the second and fourth Mondays of each month at […]",
-    "iso_start": "2026-11-09T16:30:00-05:00",
-    "iso_end": "2026-11-09T17:30:00-05:00",
+    "iso_start": "2027-05-24T16:30:00-04:00",
+    "iso_end": "2027-05-24T17:30:00-04:00",
     "schedule_instances": [
       {
-        "date": "2026-11-09",
+        "date": "2027-05-24",
         "start_time": "16:30:00",
         "end_time": "17:30:00",
         "all_day": false
@@ -880,17 +848,17 @@
     ]
   },
   {
-    "title": "Plan Commission",
-    "url": "https://mishawaka.in.gov/event/plan-commission/2026-11-10/",
-    "location": "City Hall, Council Chambers | 100 Lincolnway West | Mishawaka, IN 46544",
-    "description": "",
-    "iso_start": "2026-11-10T19:00:00-05:00",
-    "iso_end": "2026-11-10T20:00:00-05:00",
+    "title": "Parks and Recreation Board meeting",
+    "url": "https://mishawaka.in.gov/event/parks-and-recreation-board-meeting/2027-05-10/",
+    "location": "Ironworks Event Center | 414 N. Hill St. | Mishawaka, IN 46544",
+    "description": "Parks & Recreation Board The Parks & Recreation Board works in cooperation with the Parks and Recreation Department and meets on the second and fourth Mondays of each month at […]",
+    "iso_start": "2027-05-10T16:30:00-04:00",
+    "iso_end": "2027-05-10T17:30:00-04:00",
     "schedule_instances": [
       {
-        "date": "2026-11-10",
-        "start_time": "19:00:00",
-        "end_time": "20:00:00",
+        "date": "2027-05-10",
+        "start_time": "16:30:00",
+        "end_time": "17:30:00",
         "all_day": false
       }
     ]
@@ -976,33 +944,17 @@
     ]
   },
   {
-    "title": "Redevelopment Commission",
-    "url": "https://mishawaka.in.gov/event/redevelopment-commission-2-2/2026-11-16/",
+    "title": "Plan Commission",
+    "url": "https://mishawaka.in.gov/event/plan-commission/2027-05-11/",
     "location": "City Hall, Council Chambers | 100 Lincolnway West | Mishawaka, IN 46544",
-    "description": "The Mishawaka Redevelopment Commission will hold its regular meeting the fourth Monday (unless otherwise noted) of each month at 5:30 p.m. in the Board of Public Works Room at 100 […]",
-    "iso_start": "2026-11-16T17:30:00-05:00",
-    "iso_end": "2026-11-16T18:30:00-05:00",
+    "description": "",
+    "iso_start": "2027-05-11T19:00:00-04:00",
+    "iso_end": "2027-05-11T20:00:00-04:00",
     "schedule_instances": [
       {
-        "date": "2026-11-16",
-        "start_time": "17:30:00",
-        "end_time": "18:30:00",
-        "all_day": false
-      }
-    ]
-  },
-  {
-    "title": "Redevelopment Commission",
-    "url": "https://mishawaka.in.gov/event/redevelopment-commission-2-2/2026-11-23/",
-    "location": "City Hall, Council Chambers | 100 Lincolnway West | Mishawaka, IN 46544",
-    "description": "The Mishawaka Redevelopment Commission will hold its regular meeting the fourth Monday (unless otherwise noted) of each month at 5:30 p.m. in the Board of Public Works Room at 100 […]",
-    "iso_start": "2026-11-23T17:30:00-05:00",
-    "iso_end": "2026-11-23T18:30:00-05:00",
-    "schedule_instances": [
-      {
-        "date": "2026-11-23",
-        "start_time": "17:30:00",
-        "end_time": "18:30:00",
+        "date": "2027-05-11",
+        "start_time": "19:00:00",
+        "end_time": "20:00:00",
         "all_day": false
       }
     ]
@@ -1097,6 +1049,22 @@
     "schedule_instances": [
       {
         "date": "2027-04-26",
+        "start_time": "17:30:00",
+        "end_time": "18:30:00",
+        "all_day": false
+      }
+    ]
+  },
+  {
+    "title": "Redevelopment Commission",
+    "url": "https://mishawaka.in.gov/event/redevelopment-commission-2-2/2027-05-24/",
+    "location": "City Hall, Council Chambers | 100 Lincolnway West | Mishawaka, IN 46544",
+    "description": "The Mishawaka Redevelopment Commission will hold its regular meeting the fourth Monday (unless otherwise noted) of each month at 5:30 p.m. in the Board of Public Works Room at 100 […]",
+    "iso_start": "2027-05-24T17:30:00-04:00",
+    "iso_end": "2027-05-24T18:30:00-04:00",
+    "schedule_instances": [
+      {
+        "date": "2027-05-24",
         "start_time": "17:30:00",
         "end_time": "18:30:00",
         "all_day": false
