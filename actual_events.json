@@ -529,14 +529,158 @@
   },
   {
     "title": "Common Council Meeting",
-    "url": "https://mishawaka.in.gov/event/common-council-meeting-2-2-2/2026-12-21/",
+    "url": "https://mishawaka.in.gov/event/common-council-meeting-2-2-2-2/2027-01-04/",
     "location": "City Hall, Council Chambers | 100 Lincolnway West | Mishawaka, IN 46544",
     "description": "In accordance with Indiana law, please consider this our annual notice of the Mishawaka Common Council Meetings: The regular meetings of the Common Council of the City of Mishawaka, Indiana, […]",
-    "iso_start": "2026-12-21T17:45:00-05:00",
-    "iso_end": "2026-12-21T19:00:00-05:00",
+    "iso_start": "2027-01-04T17:45:00-05:00",
+    "iso_end": "2027-01-04T19:00:00-05:00",
     "schedule_instances": [
       {
-        "date": "2026-12-21",
+        "date": "2027-01-04",
+        "start_time": "17:45:00",
+        "end_time": "19:00:00",
+        "all_day": false
+      }
+    ]
+  },
+  {
+    "title": "Common Council Meeting",
+    "url": "https://mishawaka.in.gov/event/common-council-meeting-2-2-2-2/2027-02-01/",
+    "location": "City Hall, Council Chambers | 100 Lincolnway West | Mishawaka, IN 46544",
+    "description": "In accordance with Indiana law, please consider this our annual notice of the Mishawaka Common Council Meetings: The regular meetings of the Common Council of the City of Mishawaka, Indiana, […]",
+    "iso_start": "2027-02-01T17:45:00-05:00",
+    "iso_end": "2027-02-01T19:00:00-05:00",
+    "schedule_instances": [
+      {
+        "date": "2027-02-01",
+        "start_time": "17:45:00",
+        "end_time": "19:00:00",
+        "all_day": false
+      }
+    ]
+  },
+  {
+    "title": "Common Council Meeting",
+    "url": "https://mishawaka.in.gov/event/common-council-meeting-2-2-2-2/2027-03-01/",
+    "location": "City Hall, Council Chambers | 100 Lincolnway West | Mishawaka, IN 46544",
+    "description": "In accordance with Indiana law, please consider this our annual notice of the Mishawaka Common Council Meetings: The regular meetings of the Common Council of the City of Mishawaka, Indiana, […]",
+    "iso_start": "2027-03-01T17:45:00-05:00",
+    "iso_end": "2027-03-01T19:00:00-05:00",
+    "schedule_instances": [
+      {
+        "date": "2027-03-01",
+        "start_time": "17:45:00",
+        "end_time": "19:00:00",
+        "all_day": false
+      }
+    ]
+  },
+  {
+    "title": "Common Council Meeting",
+    "url": "https://mishawaka.in.gov/event/common-council-meeting-2-2-2-2/2027-04-05/",
+    "location": "City Hall, Council Chambers | 100 Lincolnway West | Mishawaka, IN 46544",
+    "description": "In accordance with Indiana law, please consider this our annual notice of the Mishawaka Common Council Meetings: The regular meetings of the Common Council of the City of Mishawaka, Indiana, […]",
+    "iso_start": "2027-04-05T17:45:00-04:00",
+    "iso_end": "2027-04-05T19:00:00-04:00",
+    "schedule_instances": [
+      {
+        "date": "2027-04-05",
+        "start_time": "17:45:00",
+        "end_time": "19:00:00",
+        "all_day": false
+      }
+    ]
+  },
+  {
+    "title": "Common Council Meeting",
+    "url": "https://mishawaka.in.gov/event/common-council-meeting-2-2-2-2/2027-05-03/",
+    "location": "City Hall, Council Chambers | 100 Lincolnway West | Mishawaka, IN 46544",
+    "description": "In accordance with Indiana law, please consider this our annual notice of the Mishawaka Common Council Meetings: The regular meetings of the Common Council of the City of Mishawaka, Indiana, […]",
+    "iso_start": "2027-05-03T17:45:00-04:00",
+    "iso_end": "2027-05-03T19:00:00-04:00",
+    "schedule_instances": [
+      {
+        "date": "2027-05-03",
+        "start_time": "17:45:00",
+        "end_time": "19:00:00",
+        "all_day": false
+      }
+    ]
+  },
+  {
+    "title": "Common Council Meeting",
+    "url": "https://mishawaka.in.gov/event/common-council-meeting-2/2027-01-18/",
+    "location": "",
+    "description": "In accordance with Indiana law, please consider this our annual notice of the Mishawaka Common Council Meetings: The regular meetings of the Common Council of the City of Mishawaka, Indiana, […]",
+    "iso_start": "2027-01-18T17:45:00-05:00",
+    "iso_end": "2027-01-18T19:00:00-05:00",
+    "schedule_instances": [
+      {
+        "date": "2027-01-18",
+        "start_time": "17:45:00",
+        "end_time": "19:00:00",
+        "all_day": false
+      }
+    ]
+  },
+  {
+    "title": "Common Council Meeting",
+    "url": "https://mishawaka.in.gov/event/common-council-meeting-2/2027-02-15/",
+    "location": "",
+    "description": "In accordance with Indiana law, please consider this our annual notice of the Mishawaka Common Council Meetings: The regular meetings of the Common Council of the City of Mishawaka, Indiana, […]",
+    "iso_start": "2027-02-15T17:45:00-05:00",
+    "iso_end": "2027-02-15T19:00:00-05:00",
+    "schedule_instances": [
+      {
+        "date": "2027-02-15",
+        "start_time": "17:45:00",
+        "end_time": "19:00:00",
+        "all_day": false
+      }
+    ]
+  },
+  {
+    "title": "Common Council Meeting",
+    "url": "https://mishawaka.in.gov/event/common-council-meeting-2/2027-03-15/",
+    "location": "",
+    "description": "In accordance with Indiana law, please consider this our annual notice of the Mishawaka Common Council Meetings: The regular meetings of the Common Council of the City of Mishawaka, Indiana, […]",
+    "iso_start": "2027-03-15T17:45:00-04:00",
+    "iso_end": "2027-03-15T19:00:00-04:00",
+    "schedule_instances": [
+      {
+        "date": "2027-03-15",
+        "start_time": "17:45:00",
+        "end_time": "19:00:00",
+        "all_day": false
+      }
+    ]
+  },
+  {
+    "title": "Common Council Meeting",
+    "url": "https://mishawaka.in.gov/event/common-council-meeting-2/2027-04-19/",
+    "location": "",
+    "description": "In accordance with Indiana law, please consider this our annual notice of the Mishawaka Common Council Meetings: The regular meetings of the Common Council of the City of Mishawaka, Indiana, […]",
+    "iso_start": "2027-04-19T17:45:00-04:00",
+    "iso_end": "2027-04-19T19:00:00-04:00",
+    "schedule_instances": [
+      {
+        "date": "2027-04-19",
+        "start_time": "17:45:00",
+        "end_time": "19:00:00",
+        "all_day": false
+      }
+    ]
+  },
+  {
+    "title": "Common Council Meeting",
+    "url": "https://mishawaka.in.gov/event/common-council-meeting-2/2027-05-17/",
+    "location": "",
+    "description": "In accordance with Indiana law, please consider this our annual notice of the Mishawaka Common Council Meetings: The regular meetings of the Common Council of the City of Mishawaka, Indiana, […]",
+    "iso_start": "2027-05-17T17:45:00-04:00",
+    "iso_end": "2027-05-17T19:00:00-04:00",
+    "schedule_instances": [
+      {
+        "date": "2027-05-17",
         "start_time": "17:45:00",
         "end_time": "19:00:00",
         "all_day": false
